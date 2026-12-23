@@ -29,7 +29,20 @@ models:
 
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></p>
 
-<p align="center"><img src="assets/sample_doodle.jpg" width="80%" alt="Sample input drawing"><br><sub>Sample input drawing</sub></p>
+<p align="center">
+<img src="assets/sample_doodle.jpg" width="35%" alt="Sample input drawing" title="Sample input drawing">
+<br><sub>Sample input drawing</sub></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Child's drawing"] --> n1["MiniCPM5-1B<br/>story"] --> n2["FLUX.2-klein<br/>pages"] --> n4["Storybook PDF"]
+n1 --> n3["VoxCPM2<br/>narration"]
+n2 --> n5["Colouring book PDF"]
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4,n5 s
+```
 
 **A child draws a character and gets a narrated storybook plus a matching colouring book.**
 
