@@ -1,59 +1,35 @@
----
-title: DoodleBook
-emoji: 📚
-colorFrom: red
-colorTo: yellow
-sdk: gradio
-sdk_version: "6.18.0"
-app_file: app.py
-pinned: false
-license: apache-2.0
-tags:
-  - hackathon
-  - build-small
-  - adventure-in-thousand-token-wood
-  - gradio
-  - flux
-  - minicpm
-  - voxcpm
-  - storybook
-  - coloring-book
-  - voice-cloning
-  - children
-models:
-  - black-forest-labs/FLUX.2-klein-4B
-  - openbmb/MiniCPM5-1B
-  - openbmb/VoxCPM2
----
-<p align="center"><img src="docs/banner.svg" alt="DoodleBook" width="100%"></p>
+<img src="docs/media/header.webp" width="100%" alt="Doodle Book. A child draws a character. It becomes a storybook.">
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></p>
+**Meet Ziggy. He began as a few black lines.** DoodleBook turns a child's drawing into a story with pictures, reads it aloud, and makes a matching colouring book to print.
 
-<p align="center">
-<img src="assets/sample_doodle.jpg" width="35%" alt="Sample input drawing" title="Sample input drawing">
-<br><sub>Sample input drawing</sub></p>
+**[Make a book](https://huggingface.co/spaces/build-small-hackathon/DoodleBook)** · [How it was built](docs/blog.md)
 
-## At a glance
+## How it works
 
-```mermaid
-flowchart LR
-n0["Child's drawing"] --> n1["MiniCPM5-1B<br/>story"] --> n2["FLUX.2-klein<br/>pages"] --> n4["Storybook PDF"]
-n1 --> n3["VoxCPM2<br/>narration"]
-n2 --> n5["Colouring book PDF"]
-classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
-class n0,n1,n2,n3,n4,n5 s
-```
+<img src="docs/media/how-it-works.webp" width="100%" alt="1. Draw: Upload or photograph a drawing. 2. Write: A small language model writes the story. 3. Paint: Each page keeps the same character. 4. Read: A voice reads it. A colouring book comes too.">
 
-**A child draws a character and gets a narrated storybook plus a matching colouring book.**
+## From one drawing
 
-## Try it
+<img src="docs/media/story.webp" width="100%" alt="Three story pages with the same orange cat: on a roof at night, finding a fallen star in a garden, and comforting the star">
 
-[Live demo](https://huggingface.co/spaces/build-small-hackathon/DoodleBook) · [How it was built](docs/blog.md)
+<sub>Pages 1 to 3 of the sample book, <i>Ziggy and the Little Lost Star</i>.</sub>
 
-## Pipeline
+- Stories of 6 to 10 pages
+- Several reading voices, or your own from a short recording
+- Two PDFs: the story and the colouring book
 
-`drawing → story (MiniCPM5-1B) → pages (FLUX.2-klein) → narration (VoxCPM2) → two PDFs`
+## The three models
+
+| Job | Model |
+|---|---|
+| Story | MiniCPM5-1B |
+| Pictures | FLUX.2-klein-4B |
+| Voice | VoxCPM2 |
+
+About 7 billion parameters in total.
 
 ---
 
-The earlier, longer notes are kept in [docs/README_original.md](docs/README_original.md).
+Built for the Build Small Hackathon, June 2026. [Apache-2.0](LICENSE)
+
+<sub><a href="docs/README_previous.md">Earlier version of this page</a></sub>
