@@ -1,12 +1,12 @@
-<img src="docs/media/header.webp" width="100%" alt="Doodle Book. A child draws a character. It becomes a storybook.">
+<img src="docs/media/header.webp" width="100%" alt="DoodleBook. Turns a child’s drawing into an illustrated storybook.">
 
-**Meet Ziggy. He began as a few black lines.** DoodleBook turns a child's drawing into a story with pictures, reads it aloud, and makes a matching colouring book to print.
+DoodleBook turns a child's drawing into an illustrated story. It reads the story aloud and makes a matching colouring book to print.
 
 **[Make a book](https://huggingface.co/spaces/build-small-hackathon/DoodleBook)** · [How it was built](docs/blog.md)
 
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Draw: Upload or photograph a drawing. 2. Write: A small language model writes the story. 3. Paint: Each page keeps the same character. 4. Read: A voice reads it. A colouring book comes too.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Draw: Upload or photograph a drawing. Write: A small language model writes the story. Paint: Each page keeps the same character. Read: A voice reads it. A colouring book comes too.">
 
 ## From one drawing
 
